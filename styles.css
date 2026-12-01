@@ -766,6 +766,11 @@ kbd {
   .spec-inner { padding: 18px; }
   .spec-title { font-size: 22px; }
   .terminal-body { padding: 16px; font-size: 20px; }
+  .term-links li { gap: 2px 10px; }
+  .term-links .key { flex-basis: 100%; min-width: 0; }
+  .term-links a { word-break: normal; overflow-wrap: anywhere; }
+  .copy { padding: 4px 10px; }
+  :root[data-mode="plain"] .terminal-body { font-size: 15px; }
   .hero-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
   .hero-actions .btn { padding: 12px 10px; font-size: 14.5px; text-align: center; }
   .robot-btn { transform: translateX(-88%); }
