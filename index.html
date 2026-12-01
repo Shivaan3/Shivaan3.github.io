@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shivaan Sharma · Software Engineer</title>
+  <meta name="description" content="Shivaan Sharma is a software engineer and Northeastern CS student building backend systems, developer tools, and game AI." />
+  <meta property="og:title" content="Shivaan Sharma · Software Engineer" />
+  <meta property="og:description" content="Projects, experience, and what's currently on the workbench." />
+  <meta name="theme-color" content="#0c0f24" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Space+Grotesk:wght@400;500;600;700&family=VT323&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    // Apply saved view mode before paint to avoid a flash.
+    // ?view=resume or ?view=lab in the URL wins over the saved preference.
+    (function () {
+      var v = new URLSearchParams(location.search).get("view"), saved = null;
+      try { saved = localStorage.getItem("lab-mode"); } catch (e) {}
+      if (v === "resume" || (v !== "lab" && saved === "plain")) document.documentElement.dataset.mode = "plain";
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="logo" href="#top" aria-label="Shivaan Sharma, back to top">
+        <span class="logo-icon" data-icon="robot"></span>
+        <span class="logo-text" data-bind="handle"></span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav">
+          <li><a href="#workbench">Projects</a></li>
+          <li><a href="#buildlog">Experience</a></li>
+          <li><a href="#breakroom">About</a></li>
+          <li><a href="#comms">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="mode-toggle" type="button" aria-pressed="false" id="modeToggle">
+        <span class="mode-label-lab">Resume view</span>
+        <span class="mode-label-plain">Lab view</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top" aria-labelledby="hero-name">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="boot deco" aria-hidden="true"><span id="bootText"></span><span class="cursor">_</span></p>
+          <div class="hero-id">
+            <img class="hero-photo plain-only" src="assets/shivaan.jpg" alt="" width="640" height="640" />
+            <div>
+              <h1 id="hero-name" class="hero-name" data-bind="name"></h1>
+              <p class="hero-role" data-bind="role"></p>
+              <p class="hero-links plain-only" id="heroLinks"></p>
+            </div>
+          </div>
+          <p class="hero-tagline lab-only" data-bind="tagline"></p>
+          <p class="hero-intro lab-only" data-bind="intro"></p>
+          <p class="hero-summary plain-only" data-bind="summary"></p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#workbench">See projects</a>
+            <a class="btn" href="#buildlog">See work experience</a>
+            <a class="btn" id="resumeBtn" href="#" download>Download resume</a>
+            <a class="btn btn-ghost" href="#comms"><span class="lab-only">Say hi</span><span class="plain-only">Contact</span></a>
+          </div>
+        </div>
+
+        <div class="hero-scene deco">
+          <div class="scene">
+            <div class="scene-wall" aria-hidden="true">
+              <span class="poster">BUILD · TEST · SHIP</span>
+              <span class="hazard"></span>
+            </div>
+            <div class="bubble" id="bubble" aria-live="polite"></div>
+            <button class="robot-btn" id="robotBtn" type="button" aria-label="Lab assistant robot. Click to hear what it says.">
+              <span id="robotMount"></span>
+            </button>
+            <div class="bench" aria-hidden="true">
+              <span class="bench-item gear"></span>
+              <span class="bench-item wrench"></span>
+            </div>
+            <div class="floor" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <section class="now panel" aria-labelledby="now-title">
+          <div class="now-head">
+            <h2 id="now-title" class="now-title"><span class="led led-amber" aria-hidden="true"></span>Now building</h2>
+            <span class="now-sub">Live status from the lab</span>
+          </div>
+          <ul class="now-list" id="nowList"></ul>
+        </section>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats-band" aria-label="Highlights">
+      <div class="wrap">
+        <ul class="stats" id="stats"></ul>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="workbench" aria-labelledby="wb-title">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="bay deco" aria-hidden="true">BAY 01 // WORKBENCH</p>
+          <h2 id="wb-title">Projects</h2>
+          <p class="section-sub">Things I've built and things on the bench right now. Open a card for the spec sheet.</p>
+        </header>
+        <div class="filters" role="group" aria-label="Filter projects" id="filters"></div>
+        <ul class="projects" id="projects"></ul>
+        <p class="sr-only" aria-live="polite" id="filterStatus"></p>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section section-alt" id="buildlog" aria-labelledby="bl-title">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="bay deco" aria-hidden="true">BAY 02 // BUILD LOG</p>
+          <h2 id="bl-title">Experience</h2>
+        </header>
+        <div class="log-grid">
+          <ol class="log" id="log"></ol>
+          <aside class="side">
+            <section class="panel side-card" aria-labelledby="edu-title" id="edu"></section>
+            <section class="panel side-card" aria-labelledby="lead-title" id="lead"></section>
+          </aside>
+        </div>
+
+        <section class="parts" aria-labelledby="parts-title">
+          <h3 id="parts-title" class="parts-title"><span class="lab-only"><span aria-hidden="true">// </span>Parts bin <span class="muted">(skills)</span></span><span class="plain-only">Skills</span></h3>
+          <div class="drawers" id="skills"></div>
+        </section>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="breakroom" aria-labelledby="br-title">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="bay deco" aria-hidden="true">BAY 03 // BREAK ROOM</p>
+          <h2 id="br-title"><span class="lab-only">Off the clock</span><span class="plain-only">Interests</span></h2>
+          <p class="section-sub lab-only">What I'm into when I'm not at a keyboard (or when I am, but not for work).</p>
+        </header>
+        <section class="badge panel lab-only" aria-label="About Shivaan" id="badge"></section>
+        <section class="panel mentor lab-only" aria-labelledby="mentor-title" id="mentor"></section>
+        <ul class="inventory lab-only" id="interests"></ul>
+        <section class="panel watchlist lab-only" aria-labelledby="watch-title" id="watchlist"></section>
+        <ul class="plain-interests plain-only" id="plainInterests"></ul>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section-alt" id="comms" aria-labelledby="comms-title">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="bay deco" aria-hidden="true">COMMS // OPEN CHANNEL</p>
+          <h2 id="comms-title">Get in touch</h2>
+          <p class="section-sub">Open to software engineering roles. Backend, full-stack, infrastructure, and AI tooling are all good.</p>
+        </header>
+        <div class="terminal panel">
+          <div class="terminal-bar deco" aria-hidden="true"><span></span><span></span><span></span><em>comms.sh</em></div>
+          <div class="terminal-body" id="terminal"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p>© <span id="year"></span> Shivaan Sharma. Hand-built with HTML, CSS & JavaScript. No frameworks were harmed.</p>
+      <p class="muted deco konami-hint">Psst: on a keyboard, type <kbd>↑</kbd><kbd>↑</kbd><kbd>↓</kbd><kbd>↓</kbd><kbd>←</kbd><kbd>→</kbd><kbd>←</kbd><kbd>→</kbd><kbd>B</kbd><kbd>A</kbd></p>
+    </div>
+  </footer>
+
+  <dialog class="spec" id="spec" aria-labelledby="spec-title">
+    <div class="spec-inner">
+      <div class="spec-head">
+        <p class="bay deco" aria-hidden="true">SPEC SHEET</p>
+        <button class="spec-close" type="button" id="specClose" aria-label="Close spec sheet">✕</button>
+      </div>
+      <div id="specBody"></div>
+    </div>
+  </dialog>
+
+  <noscript><p class="noscript">This site needs JavaScript to load its content. You can reach me at Shivaan003@gmail.com.</p></noscript>
+
+  <script src="data.js"></script>
+  <script src="pixel.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
