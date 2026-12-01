@@ -26,8 +26,8 @@ python3 -m http.server 8000
 ```
 
 ## Shareable links
-- `yoursite.com/?view=resume` opens straight into the clean Resume view.
-- `yoursite.com/?view=lab` forces the pixel lab view.
+- `shivaansharma.com/?view=resume` opens straight into the clean Resume view.
+- `shivaansharma.com/?view=lab` forces the pixel lab view.
 
 ## Deploy (GitHub Pages, free)
 1. Create a GitHub repo and push these files to it.
