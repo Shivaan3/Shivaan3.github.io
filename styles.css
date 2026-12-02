@@ -31,23 +31,23 @@
 
 /* ---------- Resume view tokens ---------- */
 :root[data-mode="plain"] {
-  --bg: #fbfbfd;
-  --bg-2: #f3f4f8;
-  --panel: #ffffff;
-  --panel-2: #f6f7fb;
-  --line: #e1e3ec;
-  --ink: #15172a;
-  --ink-2: #3c4060;
-  --muted: #5d6283;
-  --yellow: #8a6500;
-  --cyan: #0b6b8a;
-  --pink: #b5245a;
-  --green: #127a3d;
-  --amber: #9a5a00;
+  --bg: #000000;
+  --bg-2: #0a0a0a;
+  --panel: #111111;
+  --panel-2: #171717;
+  --line: #2a2a2a;
+  --ink: #f2f2f2;
+  --ink-2: #c8c8c8;
+  --muted: #9a9a9a;
+  --yellow: #f0c43c;
+  --cyan: #5ccfe6;
+  --pink: #f27aa0;
+  --green: #4ade80;
+  --amber: #f5a83a;
   --font-pixel: var(--font-body);
   --font-term: ui-monospace, "SF Mono", Menlo, monospace;
   --radius: 10px;
-  color-scheme: light;
+  color-scheme: dark;
 }
 
 *,
@@ -196,7 +196,8 @@ nav { margin-left: auto; }
 .btn:active { transform: translate(2px, 2px); }
 .btn-primary { background: var(--yellow); color: #14142b; border-color: var(--yellow); }
 .btn-primary:hover { color: #14142b; background: #ffe27a; }
-:root[data-mode="plain"] .btn-primary { background: var(--ink); border-color: var(--ink); color: #fff; }
+:root[data-mode="plain"] .btn-primary { background: var(--ink); border-color: var(--ink); color: #000; }
+:root[data-mode="plain"] .btn-primary:hover { background: #fff; color: #000; }
 .btn-ghost { background: transparent; }
 .btn[hidden] { display: none; }
 
@@ -389,7 +390,7 @@ nav { margin-left: auto; }
 :root[data-mode="plain"] .chip-btn { font-family: var(--font-body); font-size: 14px; border-radius: 999px; }
 .chip-btn:hover { border-color: var(--cyan); color: var(--cyan); }
 .chip-btn[aria-pressed="true"] { background: var(--cyan); border-color: var(--cyan); color: #0b0d1f; }
-:root[data-mode="plain"] .chip-btn[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
+:root[data-mode="plain"] .chip-btn[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #000; }
 
 .projects { display: grid; gap: 22px; }
 @media (min-width: 680px) { .projects { grid-template-columns: repeat(2, 1fr); } }
@@ -417,11 +418,11 @@ nav { margin-left: auto; }
   font-family: var(--font-pixel); font-size: 9px; padding: 6px 8px; line-height: 1;
   color: #0b0d1f; background: var(--green);
 }
-:root[data-mode="plain"] .tag { font-weight: 700; font-size: 11px; letter-spacing: 0.06em; border-radius: 999px; color: #fff; }
+:root[data-mode="plain"] .tag { font-weight: 700; font-size: 11px; letter-spacing: 0.06em; border-radius: 999px; color: #000; }
 .tag.st-progress { background: var(--amber); }
 .tag.st-proto { background: var(--cyan); }
 .tag .led { width: 7px; height: 7px; background: #0b0d1f; box-shadow: none; }
-:root[data-mode="plain"] .tag .led { background: #fff; }
+:root[data-mode="plain"] .tag .led { background: #000; }
 .updated { font-family: var(--font-term); font-size: 17px; color: var(--muted); }
 :root[data-mode="plain"] .updated { font-family: var(--font-body); font-size: 13px; }
 .card-title { font-size: 20px; font-weight: 700; }
@@ -454,7 +455,7 @@ nav { margin-left: auto; }
   box-shadow: 0 -4px 0 0 var(--yellow), 0 4px 0 0 var(--yellow), -4px 0 0 0 var(--yellow), 4px 0 0 0 var(--yellow), 12px 12px 0 0 rgba(0,0,0,0.6);
 }
 .spec::backdrop { background: rgba(5, 6, 20, 0.75); }
-:root[data-mode="plain"] .spec::backdrop { background: rgba(20, 22, 40, 0.4); }
+:root[data-mode="plain"] .spec::backdrop { background: rgba(0, 0, 0, 0.7); }
 .spec-inner { padding: 24px; }
 .spec-head { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 4px; }
 .spec-head .bay { margin-bottom: 12px; }
@@ -791,4 +792,15 @@ kbd {
   .topbar, .hero-scene, .filters, .card-open, .footer, .deco, .copy, .boot { display: none !important; }
   body { background: #fff !important; color: #000; }
   body::after { display: none; }
+  /* Resume view is black on screen; print it light. */
+  :root[data-mode="plain"] {
+    --bg: #fff; --bg-2: #f3f4f8; --panel: #fff; --panel-2: #f6f7fb; --line: #e1e3ec;
+    --ink: #15172a; --ink-2: #3c4060; --muted: #5d6283;
+    --yellow: #8a6500; --cyan: #0b6b8a; --pink: #b5245a; --green: #127a3d; --amber: #9a5a00;
+    color-scheme: light;
+  }
+  :root[data-mode="plain"] .btn-primary,
+  :root[data-mode="plain"] .chip-btn[aria-pressed="true"],
+  :root[data-mode="plain"] .tag { color: #fff; }
+  :root[data-mode="plain"] .tag .led { background: #fff; }
 }
