@@ -323,7 +323,7 @@ window.PORTFOLIO = {
       icon: "sword",
       title: "League of Legends",
       text: "Im a Yone main. Ranked is the best teacher of patience I've ever had.",
-      stat: { value: "Emerald 3 · 23 LP", label: "current rank" },
+      stat: { icon: "emerald", value: "Emerald 3 · 23 LP" },
     },
     { icon: "block", title: "Minecraft", text: "My first real video game. Sparked my love for games and creative outlets. LOVE Minecraft!" },
     { icon: "climb", title: "Rock Climbing", text: "Bouldering is just physical leetcode problems." },

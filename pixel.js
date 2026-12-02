@@ -25,6 +25,8 @@
     d: "#8b5a2b", // dirt
     D: "#6b4220", // dark dirt
     O: "#ff8c2a", // orange
+    V: "#0f7a3f", // deep emerald
+    L: "#b8ffd6", // emerald highlight
   };
 
   // Main robot, built from parts so arms/eyes can animate independently.
@@ -119,6 +121,20 @@
       "..kBk.Y.....",
       ".kBk........",
       ".kk.........",
+    ],
+    emerald: [
+      "............",
+      "...kkkkkk...",
+      "..kLLGGGgk..",
+      ".kLGGGGGggk.",
+      "kVVVVVVVVVVk",
+      "kGLGGGGGgVVk",
+      ".kGGGGGgVVk.",
+      "..kGGGgVVk..",
+      "...kGgVVk...",
+      "....kgVk....",
+      ".....kk.....",
+      "............",
     ],
     block: [
       "kkkkkkkkkkkk",

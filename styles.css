@@ -590,6 +590,8 @@ nav { margin-left: auto; }
 .slot-stat { color: var(--ink) !important; }
 .slot-stat strong { font-family: var(--font-pixel); font-size: 14px; color: var(--pink); margin-right: 4px; }
 :root[data-mode="plain"] .slot-stat strong { font-size: 16px; color: var(--ink); }
+.slot-stat.has-icon { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 16px; }
+.slot-stat .stat-icon { width: 28px; height: 28px; flex: none; }
 .specs { margin: 4px 0 0; display: grid; gap: 4px; padding: 10px 12px; background: var(--bg); border: 1px dashed var(--line); }
 :root[data-mode="plain"] .specs { background: var(--panel-2); border-radius: 8px; }
 .specs div { display: flex; justify-content: space-between; gap: 12px; font-family: var(--font-term); font-size: 19px; line-height: 1.2; }

@@ -273,7 +273,8 @@
         <span class="slot-icon">${Pixel.icon(i.icon)}</span>
         <h3 class="slot-title">${esc(i.title)}</h3>
         <p>${esc(i.text)}</p>
-        ${i.stat ? `<p class="slot-stat"><strong>${esc(i.stat.value)}</strong> ${esc(i.stat.label)}</p>` : ""}
+        ${i.stat && i.stat.icon ? `<p class="slot-stat has-icon">${Pixel.icon(i.stat.icon, "stat-icon")}<span>${esc(i.stat.value)}</span></p>` : ""}
+        ${i.stat && !i.stat.icon ? `<p class="slot-stat"><strong>${esc(i.stat.value)}</strong> ${esc(i.stat.label)}</p>` : ""}
         ${i.specs ? `<dl class="specs">${i.specs.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>` : ""}
       </li>`)
     .join("");
