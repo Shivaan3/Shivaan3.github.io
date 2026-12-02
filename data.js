@@ -294,7 +294,7 @@ window.PORTFOLIO = {
 
   // "Mentor mode" panel in the About section.
   mentor: {
-    title: "Mentor mode",
+    title: "Mentorship",
     fact: "Fun fact: my college admissions essay was about how I'm like Yoda. Teaching and mentoring are my favorite parts of any team.",
     log: [
       ["400+", "students as a Northeastern TA"],
@@ -310,7 +310,7 @@ window.PORTFOLIO = {
     {
       icon: "pc",
       title: "PC Building",
-      text: "Built my own rig in 2020 and haven't stopped reading spec sheets since.",
+      text: "Built my own rig in 2020 and have been upgrading since!",
       specs: [
         ["CPU", "Ryzen 7 5700X"],
         ["GPU", "RTX 3060 Ti"],
@@ -322,14 +322,14 @@ window.PORTFOLIO = {
     {
       icon: "sword",
       title: "League of Legends",
-      text: "Yone main. Ranked queue is the best teacher of patience I've ever had.",
-      stat: { value: "397K", label: "Yone mastery points" },
+      text: "Im a Yone main. Ranked is the best teacher of patience I've ever had.",
+      stat: { value: "Emerald 3 · 23 LP", label: "current rank" },
     },
-    { icon: "block", title: "Minecraft", text: "Where I first learned that systems design is just redstone with extra steps." },
-    { icon: "climb", title: "Rock Climbing", text: "Bouldering is debugging with your whole body." },
+    { icon: "block", title: "Minecraft", text: "My first real video game. Sparked my love for games and creative outlets. LOVE Minecraft!" },
+    { icon: "climb", title: "Rock Climbing", text: "Bouldering is just physical leetcode problems." },
     { icon: "chart", title: "Stock Market", text: "I keep up with the markets and follow how companies are doing." },
     { icon: "band", title: "WHOOP", text: "I wear a WHOOP and keep an eye on sleep, strain, and recovery." },
-    { icon: "ball", title: "Basketball", text: "Pickup games whenever I can find a court." },
+    { icon: "ball", title: "Basketball", text: "Pickup games with my brother! Im not very good but alot of fun!" },
   ],
 
   watchlist: {
