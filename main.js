@@ -81,7 +81,10 @@
   });
 
   /* ---------- now building ---------- */
-  $("#nowList").innerHTML = D.nowBuilding
+  // "ongoing" first, then highest percentage down; anything without progress goes last.
+  const rank = (p) => (p === "ongoing" ? Infinity : typeof p === "number" ? p : -1);
+  $("#nowList").innerHTML = [...D.nowBuilding]
+    .sort((a, b) => rank(b.progress) - rank(a.progress))
     .map((n) => `
       <li class="now-item">
         <span class="led led-amber" aria-hidden="true"></span>
