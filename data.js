@@ -41,7 +41,7 @@ window.PORTFOLIO = {
     { value: "400+", label: "students supported as a TA" },
     { value: "4", label: "engineers on the team I lead" },
     { value: "235,114", label: "tennis matches modeled" },
-    { value: "1st", label: "place, WPI Savage Soccer 2022" },
+    { value: "1st", label: "place, WPI Robotics Competition 2022" },
   ],
 
   links: {
