@@ -23,7 +23,7 @@ window.PORTFOLIO = {
   // Resume view uses this instead of the tagline + intro.
   summary:
     "Software engineer and Computer Science student at Northeastern University (concentration in AI, graduating 2027). " +
-    "Part-time software engineer at Wolters Kluwer on UpToDate, and technical team lead for a client-sponsored healthcare web application. " +
+    "Part-time software engineer at Wolters Kluwer on UpToDate, and technical team lead who shipped a client-sponsored healthcare web application. " +
     "Experienced across backend, full-stack, and systems work in Java, TypeScript, SQL, Python, and C.",
   intro:
     "Computer Science student at Northeastern (Class of 2027) and part-time software engineer at Wolters Kluwer. " +
@@ -32,15 +32,14 @@ window.PORTFOLIO = {
   // What the robot is "working on" right now. Shown in the NOW BUILDING board.
   nowBuilding: [
     { label: "Hokm multiplayer web app", detail: "Lobbies, join codes, reconnection", progress: 72 },
-    { label: "Healthcare web platform", detail: "Leading a 4-engineer practicum team", progress: 95 },
     { label: "UpToDate features", detail: "Part-time at Wolters Kluwer", progress: "ongoing" },
     { label: "Roblox battlegrounds game", detail: "Next up: combat, duels, dungeons", progress: 43 },
   ],
 
   stats: [
     { value: "400+", label: "students supported as a TA" },
-    { value: "4", label: "engineers on the team I lead" },
-    { value: "235,114", label: "tennis matches modeled" },
+    { value: "4", label: "engineers on the team I led" },
+    { value: "3×", label: "faster than estimated on a Wolters Kluwer accessibility initiative" },
     { value: "1st", label: "place, WPI Robotics Competition 2022" },
   ],
 
@@ -196,18 +195,18 @@ window.PORTFOLIO = {
     {
       org: "Northeastern University — Software Engineering Consulting Practicum",
       role: "Technical Team Lead",
-      dates: "Sep 2026 – Present",
+      dates: "Sep 2026 – Dec 2026",
       location: "Boston, MA",
-      current: true,
+      current: false,
       points: [
-        "Lead a four-engineer team building a web platform that replaces a spreadsheet-based clinical growth-chart workflow for a healthcare client.",
+        "Led a four-engineer team that built and shipped a web platform replacing a spreadsheet-based clinical growth-chart workflow for a healthcare client.",
         "Implemented authentication, institution-scoped records, and admin-configurable data retention and deletion.",
-        "Run weekly client meetings and sprint planning, and helped re-plan deployment from AWS to self-hosted Docker containers so the client can run it after handoff.",
+        "Ran weekly client meetings and sprint planning, and helped re-plan deployment from AWS to self-hosted Docker containers so the client can run it after handoff.",
       ],
       brief: [
-        "Lead a team of four engineers building a healthcare web platform that replaces a spreadsheet-based workflow.",
+        "Led a team of four engineers that shipped a healthcare web platform replacing a spreadsheet-based workflow.",
         "Built authentication, institution-scoped records, and configurable data retention.",
-        "Run weekly client meetings and sprint planning; re-planned deployment around self-hosted Docker containers.",
+        "Ran weekly client meetings and sprint planning; re-planned deployment around self-hosted Docker containers.",
       ],
       stack: ["React", "TypeScript", "Node.js", "PostgreSQL", "Docker"],
     },
