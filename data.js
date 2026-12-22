@@ -246,7 +246,7 @@ window.PORTFOLIO = {
     school: "Northeastern University",
     degree: "B.S. Computer Science, concentration in AI",
     dates: "2023 – 2027",
-    gpa: "3.78 / 4.0 · Dean's List",
+    gpa: "3.81 / 4.0 · Dean's List",
     coursework: [
       "Object-Oriented Design",
       "Algorithms & Data Structures",
